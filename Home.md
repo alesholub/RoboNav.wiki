@@ -1,4 +1,4 @@
-## RoboNav
+# RoboNav
 RoboNav is Android application for visual navigation of mobile robots (OpenCV + BlueTerm)
 
 **Notes:**
