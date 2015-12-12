@@ -42,6 +42,10 @@ RoboNav is Android application for visual navigation of mobile robots (OpenCV + 
 
 - more preferences are available at bluetooth terminal (after quitting of visual navigation by standard "back" button in Android)
 
+**RoboNav screenshot (example)**
+![RoboNav screenshot (example)](http://www.vmoste.cz/RoboNav/RoboNav01m.png)
+Search mode is 3 (RoboTour). Debug is off. Input mode is 0 (run). Voice output is muted. Blue dots and lines are part of map. Green dots in the map are defined waypoints. Orange dot is actual (next) waypoint. Red contour indicates detected road. Sloping red line indicates navigation recommendation (turn left). Red point and black line indicates top point of detected road. Yellow numbers at right center shows actual time and configured start time (in brackets).
+
 **Supported serial/bluetooth commands for robot:**
 - s = stop
 - f or w = forward
